@@ -1,0 +1,11 @@
+Copyright (c) 2026 Amrutlal Patel. All rights reserved.
+
+KidPilot Learning is provided free of charge for children, parents, guardians, teachers, and schools to use for learning.
+
+This app was developed with assistance from OpenAI Codex.
+
+Unauthorized commercial resale is prohibited.
+
+You may share the official GitHub release link for free educational use. Do not sell, repackage for commercial resale, misrepresent ownership, or publish modified versions under the KidPilot name without written permission from the copyright owner.
+
+This software is provided as-is, without warranty of any kind. Parents, guardians, and schools remain responsible for supervising children's use of the app and for deciding whether the app is suitable for their learners.
